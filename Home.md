@@ -6,7 +6,7 @@
 2. 주요기능
 3. 사용 가이드
 4. 개발 가이드
-5. 프로젝트 구조
+5. [프로젝트 구조](https://github.com/211shyn/ossw25_1/wiki/%F0%9F%93%81%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 6. API 레퍼런스
 
 ## Team members
