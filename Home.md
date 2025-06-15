@@ -4,7 +4,7 @@
 ## Content
 1. [시작하기](https://github.com/211shyn/ossw25_1/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 2. 주요기능
-3. 사용 가이드
+3. [사용 가이드](https://github.com/211shyn/ossw25_1/wiki/%EC%95%B1-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
 4. 개발 가이드
 5. [프로젝트 구조](https://github.com/211shyn/ossw25_1/wiki/%F0%9F%93%81%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 6. [API 레퍼런스](https://github.com/211shyn/ossw25_1/wiki/Api-reference)
